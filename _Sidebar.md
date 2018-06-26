@@ -1,9 +1,10 @@
-# My menu
+# Blockchain 3D Explorer Wiki
 * [Home][home]
-* [Technical documentation][techdocs]
+* [Contribute to Blockchain3d][techdocs]
   * Item2  
-* [User manual][usermanual]
+* [Getting Started][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+
+[home]: https://github.com/blockchain3d/wiki/Home
+[techdocs]: https://github.com/blockchain3d/wiki/Technical-documentation
+[usermanual]: https://github.com/blockchain3d/wiki/User-manual

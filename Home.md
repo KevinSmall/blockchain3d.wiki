@@ -1,6 +1,6 @@
 # Blockchain 3D Developer Documentation
 
-[Minimal Scene](MinimalScene.md)
+[Minimal Scene](https://github.com/blockchain3d/wiki/MinimalScene.md)
 
 Image in this wiki images folder:
 [[/images/home_sky_01.png|alt=sky]]

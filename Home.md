@@ -3,22 +3,18 @@
 
 [[/images/b3d-home-banner.jpg|alt=skybanner]]
 
-This wiki is a work in progress.
+This wiki is a work in progress. These pages are largely done:
 
-These pages are largely done:
+## [Engine Overview](https://github.com/KevinSmall/blockchain3d/wiki/EngineOverview)
+An explanation of how the engine works under the hood. This is a good place to start.
 
-## [Hello World](https://github.com/KevinSmall/blockchain3d/wiki/MinimalScene)
-Walkthrough of how to create a [minimal scene](https://github.com/KevinSmall/blockchain3d/wiki/MinimalScene) with the barest minumum game objects, enough to retrieve bitcoin graph data without any fancy visuals.
+## [Hello World - Creating a Minimal Scene](https://github.com/KevinSmall/blockchain3d/wiki/MinimalScene)
+Walkthrough of how to create a [[minimal scene|MinimalScene]] with the barest minumum game objects, enough to retrieve bitcoin graph data without any fancy visuals.
+
+___
 
 These pages are not done:
-## [Engine Overview]()
 
 ## [How to add a new Adaptor]()
 
 ## [How to create a new Visualisation]()
-
-Testing:
-Using a wiki markup syntax to make links, this link style has the advantage of being colored red if the link is broken.
-
-[[Minimal Scene|MinimalScene]]
-[[Minimal Scene|MinimalScene2]]

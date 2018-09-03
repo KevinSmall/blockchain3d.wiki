@@ -5,7 +5,7 @@ Take a look at the scene in the folder `\Assets\B3d\Demos\Btc\Minimal\Scenes`. O
 
 ![](./images/unity_scene_minimal_editor.jpg)
 
-The most important game object is called `B3dEngineAllInOne`. This is a prefab containing all the necessary game objects for the blockchain3D engine. All we have to provide to access graph data is a miminal **graph factory** object. A graph factory object is any game object with a script attached that implements `IGraphFactory`. For example:
+The most important game object is called `B3dEngineAllInOne`. This is a prefab containing all the necessary game objects for the blockchain3d engine. All we have to provide to access graph data is a miminal **graph factory** object. A graph factory object is any game object with a script attached that implements the C# interface `IGraphFactory`. For example:
 
 ```csharp
 public class MinimalGraphFactory : MonoBehaviour, IGraphFactory
@@ -15,7 +15,7 @@ public class MinimalGraphFactory : MonoBehaviour, IGraphFactory
       // Request data for an address
       Debug.Log("Asking for data for address...");
       FrontEndController.Instance.GetAddressData("17mjNZWa3LVXnpiewKae3VkWyDCqKwt7PV", 1);
-      // Or use FrontEndController.Instance.GetTransactionData()
+      // Or use FrontEndController.Instance.GetTransactionData() in a similar way
    }
    
    void IGraphFactory.CreateOrUpdateEdge(CdmEdge edgeNew)

@@ -19,7 +19,7 @@ Going a bit deeper into how the Unity app is structured, there are three distinc
 To follow the implementation of these in Unity, open the prefab `B3dEngineAllInOne` in folder `Assets\B3d\Assets\Prefabs`. Then, in the diagram from the bottom up:
 
 # Adaptor Layer
-The adaptor layer is what communicates with the external world. It requests data from whatever data source is suitable for it. Data sources could be files, web APIs, local applications, whatever we can code for to provide data. The adaptor's job is to manage the data requests and convert the data into a common format called the **common data model**.
+The adaptor layer is what communicates with the external world. It requests data from a data source. Data sources could be files, web APIs, local applications, whatever we can code for to provide data. The adaptor's job is to manage the data requests and convert the data into a common format called the **common data model**.
 
 The adaptor layer is stateless, it doesn't cache anything and keeps no record of what data it has dealt with in the past. Each request it receives is treated as a new independent thing that it will blindly fulfil.
 
@@ -32,7 +32,7 @@ For example, look at these adaptors in the folder `Assets\B3d\Engine\Adaptors\Sc
 | `AdaptorBtcDotInfo.cs` | Btc | blockchain.info |
 | `AdaptorBtcOfflineFiles.cs` | Btc | Files in a Unity resources folder |
 
-These adaptors provide nitcoin data from different data sources. One is online data sourced from blockchain.info, the other is offline data sourced from the Unity resources folder `Assets/B3d/Engine/Adaptors/Resources/`.
+These adaptors provide bitcoin data from different data sources. One is online data sourced from blockchain.info, the other is offline data sourced from the Unity resources folder `Assets/B3d/Engine/Adaptors/Resources/`.
 
 Let's look at the implementation of the adaptor layer.
 
@@ -46,7 +46,9 @@ Look at these components on the `B3dEngineAllInOne` prefab.
 
 
 # Common Data Model (Cdm)
-Cdm is the Common Data Model, our **modelled truth**.
+The Common Data Model, or **Cdm** is our **modelled truth**. The disparate formats of the various data sources are standardised and stored in a common data format. It is generic and handles any adaptor from any family. The Cdm handles paging and caching. It holds the entire graph pool that we've received so far. It does not know world state. It sends out graph fragments as events and any listener can consume them.  
+
+The Cdm is implemented with a small class hierarchy that allows for core fucntionality and family specific functionality (more on this later). 
 
 ..*work in progress*..
 
@@ -56,7 +58,7 @@ Cdm is the Common Data Model, our **modelled truth**.
 
 
 # Frontend Layer
-The frontend is a visualisation of the **modelled truth** contained in the Cdm.
+The frontend is a visualisation of the **modelled truth** contained in the Cdm. This will normally be the bulk of the Unity scene, all the pretty visuals and the physics engine are here.
 
 ..*work in progress*..
 

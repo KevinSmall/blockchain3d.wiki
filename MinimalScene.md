@@ -1,7 +1,7 @@
 # Hello World - Creating a Minimal Scene
 If you are interested in the barest minimum build to see bitcoin graph data, without any fancy visuals, then here is demo scene for you!
 
-Take a look at the scene in the folder `\Assets\B3d\Demos\Btc\Minimal\Scenes`. Open the scene called `minimal`:
+Take a look at the scene in the folder `Assets/B3d/Demos/Btc/Minimal/Scenes`. Open the scene called `minimal`:
 
 ![](./images/unity_scene_minimal_editor.jpg)
 

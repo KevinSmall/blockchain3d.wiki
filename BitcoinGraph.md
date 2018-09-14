@@ -20,7 +20,7 @@ The key to the above diagram is:
 | E1 | Edge 1. This edge moves 12273 mBTC into the Tx, and 12232 mBTC from the Tx back into Addr A ("giving change"). |
 | E2 | Edge 2. This edge moves 40 mBTC from the Tx into Addr B. |
 
-The blockchain3D project takes the above logic and projects it into 3D. Keeping the same convention of red cubes for addresses and blue spheres for transactions, we can view bitcoin data like this:
+The blockchain3D project takes the above logic and projects it into 3D. Keeping a similar convention of red cubes for addresses and blue spheres for transactions, we can view bitcoin data like this:
 
 ![](./images/graph-bitcoin-01.png)
 

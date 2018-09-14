@@ -36,7 +36,7 @@ For example, look at these adaptors in the folder `Assets/B3d/Engine/Adaptors/Sc
 
 These adaptors provide bitcoin data from different data sources. One is online data sourced from blockchain.info, the other is offline data sourced from the Unity resources folder `Assets/B3d/Engine/Adaptors/Resources/`.
 
-Let's look at the implementation of the adaptor layer.
+See the page about [[adaptors|Adaptors]] for more details on the adaptors currently available.  Now let's look at the implementation of the adaptor layer.
 
 ## Implementation
 
@@ -62,7 +62,7 @@ The frontend is a visualisation of the **modelled truth** contained in the Cdm. 
 
 ## Implementation
 
-![](./images/unity_prefab_fe2.png)
+![](./images/unity_prefab_fe.png)
 
 In the inspector, the frontend expects a reference to the **Cdm** being used, and a **GraphFactory**. The frontend makes requests to the Cdm for data, and when data is returned the frontend calls the appropriate graph factory methods. The graph factory can then do whatever is desired for the particular visualisation (create 3d objects in the scene, for example). 
 

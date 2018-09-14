@@ -27,13 +27,13 @@ A a real-world example of a [[bitcoin transaction|BitcoinGraph]] represented as 
 Now you understand graphs, it is time to look at the engine:
 
 ## [Engine Overview](https://github.com/KevinSmall/blockchain3d/wiki/EngineOverview)
-An explanation of [[how the engine works|EngineOverview]] under the hood. This is a good place to start.
+An explanation of [[how the engine works|EngineOverview]] under the hood. After understanding graph terminology, this is a good place to start.
 
 ## [Hello World - Creating a Minimal Scene](https://github.com/KevinSmall/blockchain3d/wiki/MinimalScene)
 Walkthrough of how to create a [[minimal scene|MinimalScene]] with the barest minumum game objects, enough to retrieve bitcoin graph data without any fancy visuals.
 
-___
-
+## [Adaptors - Data Sources Available](https://github.com/KevinSmall/blockchain3d/wiki/Adaptors)
+Overview of [[adaptors|Adaptors]] currently available, how they work and their data sources.
 
 This wiki is a work in progress. These pages are not done at all or are incomplete:
 
